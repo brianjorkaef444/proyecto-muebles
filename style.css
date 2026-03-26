@@ -1,0 +1,167 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    background-color: #9370D8;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+header {
+    display: flex;
+    min-height: 70px;
+    background-color: blueviolet;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 120px;
+    margin-right: 10px;
+}
+
+nav a {
+    font-weight: 600;
+    padding-right: 30px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+    }
+    nav {
+        padding: 10px 0px;
+    }
+}
+
+/* Estilos específicos de la página de inicio */
+.elsillon {
+    position: absolute;
+    top: 69%;
+    left: 10%;
+    transform: translate(-50%, -50%);
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.10s; 
+}
+
+.del {
+    position: absolute;
+    top: 69%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.10s;
+}
+
+.wel {
+    position: absolute;
+    top: 69%;
+    left: 83%;
+    transform: translate(-50%, -50%);
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.10s;
+}
+
+.texto-esquina {
+    color: #ffffff;
+    font-size: 30px;
+    position: absolute;
+    top: 90px;
+    left: 300px;
+    font-family: Arial Black;
+}
+
+/* Estilos para la sección de navegación adicional */
+#barra-navegacion {
+    background-color: #333;
+    color: white;
+    padding: 80px;
+    position: relative;
+    top: 600px;
+    left: 0px;
+}
+
+#barra-navegacion ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#barra-navegacion li {
+    display: inline;
+    margin-right: 10px;
+}
+
+#barra-navegacion a {
+    color: white;
+    text-decoration: none;
+}
+
+#kilo ul {
+    list-style-type: none;
+    padding: 0;
+    position: absolute;
+    top: 820px;
+    left: 780px;
+}
+
+#kil ul {
+    list-style-type: none;
+    padding: 0;
+    position: absolute;
+    top: 880px;
+    left: 1550px;
+}
+
+#kil a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Estilos específicos para la página "Acerca de Nosotros" */
+#acerca-de-nosotros {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+#acerca-de-nosotros h1 {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#acerca-de-nosotros h2 {
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+
+#acerca-de-nosotros p {
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+#acerca-de-nosotros ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+#acerca-de-nosotros ul li {
+    margin-bottom: 10px;
+}
